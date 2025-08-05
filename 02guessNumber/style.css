@@ -89,3 +89,32 @@ button {
       display: inline-block;
       margin-right: 10px;
     }
+     @media (max-width:824px){
+      .game-container {
+    width: 100vw;
+    max-width: 70vw;
+    }
+     button {
+      width: 40%;
+     
+    }
+    }
+     @media (max-width:450px){
+      .game-container {
+    width: 100vw;
+    max-width: 95vw;
+    }
+     button {
+      width: 44%;
+     
+    }
+    }
+     @media (max-width:300px){
+      .game-container {
+    width: 99vw;
+    }
+     button {
+      width: 46%;
+     
+    }
+    }
