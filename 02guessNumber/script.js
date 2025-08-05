@@ -31,17 +31,17 @@ function showResult(){
     newTrails.innerText=inputBox.value;
     score.append(newTrails);
     if(userNum>randomNum){
-        message.innerHTML= `Not Correct! Input  again sammler than ${inputBox.value}. `;
+        message.innerHTML= `Not Correct! Input  again smaller than ${inputBox.value}. `;
     }else if(userNum<randomNum){
         message.innerHTML= `Not Correct! Input  again bigger than ${inputBox.value}. `
     }else{
         message.innerHTML="yah,You guessed correct number.";
         if(count===1){
-            score.innerText=`Great man,you guessed  right in first try.`
+            score.innerText=`Great man,you guessed it right in  the first try.`
         } else if(count===2){
-            score.innerText=`Great man,you guessed  right in second try.`
+            score.innerText=`Great man,you guessed it right in  the second try.`
         }else{
-            score.innerText=`Great man,you guessed  right in ${count} try.`
+            score.innerText=`"Finally got it right in the ${count} try!`
         }
     }
   
